@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistante Babysitter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <a href="index.html">
+          <img src="media/logo babysitter.png" alt="TinyTreasures Logo">
+        </a>
+      </div>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="babysitters.html">Nos Babysitters</a></li>
+          <li><a href="appointment.html">Rendez-vous</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Section Chatbot -->
+  <main class="container">
+    <h2>🤖 Assistance Babysitter</h2>
+    <p style="text-align: center; margin-bottom: 2rem;">Posez vos questions ici et obtenez des réponses instantanées !</p>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <div>
+          <h3>Chatbot Babysitter</h3>
+        </div>
+        <div class="chat-status">
+          <span class="status-dot"></span>
+          <span>En ligne</span>
+        </div>
+      </div>
+      
+      <div id="bs-messages" class="chat-messages">
+        <div class="message bot-message">
+          <div class="message-info">
+            <img src="media/avatar babysitter.jpg" alt="Bot" class="avatar">
+            <strong>Assistante</strong>
+          </div>
+          <div class="message-text">
+            Bonjour 👋 Je suis votre assistante virtuelle pour trouver une babysitter. Posez-moi vos questions (ex: "trouver", "disponibilité", "prix", "contact").
+          </div>
+          <div class="suggestions">
+            <button class="suggestion-chip" data-query="Comment trouver une babysitter?">Trouver une babysitter</button>
+            <button class="suggestion-chip" data-query="Quels sont vos tarifs?">Tarifs</button>
+            <button class="suggestion-chip" data-query="Comment prendre rendez-vous?">Rendez-vous</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="typing-indicator" id="typing-indicator">
+        <span>L'assistante écrit</span>
+        <div class="typing-dots">
+          <div class="typing-dot"></div>
+          <div class="typing-dot"></div>
+          <div class="typing-dot"></div>
+        </div>
+      </div>
+      
+      <div class="chat-input">
+        <input id="bs-input" type="text" placeholder="Écrivez votre message..." />
+        <button id="bs-send">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

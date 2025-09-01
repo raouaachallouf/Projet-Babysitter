@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prendre un Rendez-vous | TinyTreasures</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="media/logo babysitter.png" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="media/logo babysitter.png" alt="TinyTreasures Logo" />
+          </a>
+        </div>
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="babysitters.html">Nos Babysitters</a></li>
+            <li><a href="appointment.html" class="active">Rendez-vous</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Add this section to appointment.html before the appointment form -->
+
+    <section class="pricing-section" style="margin-top: 2rem; background: none">
+      <div class="container">
+        <h2>Nos Tarifs</h2>
+        <div class="table-container">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Type de Service</th>
+                <th>Tarif Horaire</th>
+                <th>Durée Minimum</th>
+                <th>Conditions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Garde Régulière</td>
+                <td>14€/heure</td>
+                <td>3 heures</td>
+                <td>Engagement minimum 1 mois</td>
+              </tr>
+              <tr>
+                <td>Garde Ponctuelle</td>
+                <td>16€/heure</td>
+                <td>2 heures</td>
+                <td>Réservation 24h à l'avance</td>
+              </tr>
+              <tr>
+                <td>Garde d'Urgence</td>
+                <td>20€/heure</td>
+                <td>1 heure</td>
+                <td>Selon disponibilité</td>
+              </tr>
+              <tr>
+                <td>Weekends & Jours Fériés</td>
+                <td>22€/heure</td>
+                <td>3 heures</td>
+                <td>Majoration de 50%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="appointment-hero">
+      <div class="container">
+        <div class="appointment-card">
+          <h1>Réserver votre Baby-sitter</h1>
+          <p>Prenez rendez-vous avec nos professionnels qualifiés</p>
+
+          <form class="appointment-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="babysitter">
+                  <i class="fas fa-user"></i> Choisir votre Baby-sitter
+                </label>
+                <select id="babysitter" name="babysitter" required>
+                  <option value="">Sélectionnez...</option>
+                  <option value="anais">Anaïs Martin</option>
+                  <option value="emma">Eden Dubois</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="service">
+                  <i class="fas fa-concierge-bell"></i> Type de Service
+                </label>
+                <select id="service" name="service" required>
+                  <option value="">Sélectionnez...</option>
+                  <option value="regular">Garde Régulière</option>
+                  <option value="ponctual">Garde Ponctuelle</option>
+                  <option value="urgence">Garde d'Urgence</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="date"> <i class="fas fa-calendar"></i> Date </label>
+                <input type="date" id="date" name="date" required />
+              </div>
+
+              <div class="form-group">
+                <label for="time"> <i class="fas fa-clock"></i> Heure </label>
+                <input type="time" id="time" name="time" required />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="duration">
+                  <i class="fas fa-hourglass-half"></i> Durée
+                </label>
+                <select id="duration" name="duration" required>
+                  <option value="">Sélectionnez...</option>
+                  <option value="2">2 heures</option>
+                  <option value="4">4 heures</option>
+                  <option value="6">6 heures</option>
+                  <option value="8">8 heures</option>
+                  <option value="custom">Personnalisé</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="notes">
+                  <i class="fas fa-comment"></i> Notes spéciales
+                </label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="4"
+                  placeholder="Informations importantes à communiquer..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-calendar-check"></i> Confirmer la réservation
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

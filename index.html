@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TinyTreasures</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="media/logo babysitter.png" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="media/logo babysitter.png" alt="TinyTreasures Logo" />
+          </a>
+        </div>
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="babysitters.html">Nos Babysitters</a></li>
+            <li><a href="AssistanceBabysitter.html">Assistance Babysitter</a></li>
+            <li><a href="appointment.html">Rendez-vous</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="video-background">
+        <video autoplay muted loop playsinline>
+          <source
+            src="https://videos.pexels.com/video-files/3195392/3195392-uhd_2560_1440_25fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </div>
+      <div class="hero-content">
+        <h1>Gardez vos enfants avec confiance</h1>
+        <p>
+          Des baby-sitters professionnels, attentionnés et expérimentés pour
+          prendre soin de vos petits trésors.
+        </p>
+        <div class="cta-buttons">
+          <a href="appointment.html" class="btn btn-primary"
+            >Réserver maintenant</a
+          >
+          <a href="babysitters.html" class="btn btn-secondary"
+            >Nos Babysitters</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <div class="feature-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Sécurité garantie</h3>
+          <p>Tous nos baby-sitters sont vérifiés et certifiés</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-clock"></i>
+          <h3>Disponibilité 24/7</h3>
+          <p>Service flexible adapté à vos besoins</p>
+        </div>
+        <div class="feature-card">
+          <i class="fas fa-heart"></i>
+          <h3>Service personnalisé</h3>
+          <p>Une attention particulière pour chaque enfant</p>
+        </div>
+      </div>
+    </section>
+    <!-- Add this section to appointment.html before the appointment form -->
+    <section class="pricing-section">
+      <div class="container">
+        <h2>Nos Tarifs</h2>
+        <div class="table-container">
+          <table class="pricing-table">
+            <thead>
+              <tr>
+                <th>Type de Service</th>
+                <th>Tarif Horaire</th>
+                <th>Durée Minimum</th>
+                <th>Conditions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Garde Régulière</td>
+                <td>14€/heure</td>
+                <td>3 heures</td>
+                <td>Engagement minimum 1 mois</td>
+              </tr>
+              <tr>
+                <td>Garde Ponctuelle</td>
+                <td>16€/heure</td>
+                <td>2 heures</td>
+                <td>Réservation 24h à l'avance</td>
+              </tr>
+              <tr>
+                <td>Garde d'Urgence</td>
+                <td>20€/heure</td>
+                <td>1 heure</td>
+                <td>Selon disponibilité</td>
+              </tr>
+              <tr>
+                <td>Weekends & Jours Fériés</td>
+                <td>22€/heure</td>
+                <td>3 heures</td>
+                <td>Majoration de 50%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section class="babysitters">
+      <div class="container">
+        <h2>Nos Babysitters Disponibles</h2>
+        <div class="babysitter-grid">
+          <div class="babysitter-card">
+            <a href="./profile_anais.html">
+              <img src="media/Anaiis.jpg" alt="Anaïs Martin" />
+              <h3>Anaïs Martin</h3>
+            </a>
+            <p>
+              <strong>Région :</strong> Paris<br /><strong>Téléphone :</strong>
+              06 12 34 56 78<br /><strong>Expérience :</strong> 5 ans
+            </p>
+            <ul class="skills">
+              <li>Premiers secours</li>
+              <li>Activités ludiques</li>
+              <li>Sorties éducatives</li>
+            </ul>
+          </div>
+          <div class="babysitter-card">
+            <a href="./profile_emma.html">
+              <img src="media/emma.jpg" alt="Emma Dubois" />
+              <h3>Eden Dubois</h3>
+            </a>
+            <p>
+              <strong>Région :</strong> Lyon<br /><strong>Téléphone :</strong>
+              07 98 76 54 32<br /><strong>Expérience :</strong> 3 ans
+            </p>
+            <ul class="skills">
+              <li>Éveil musical</li>
+              <li>Aide aux devoirs</li>
+              <li>Activités sportives</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
